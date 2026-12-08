@@ -24,8 +24,7 @@ class Scoreboard(Turtle):
         self.l_score += 1
         if self.l_score > self.r_score:
             self.goto(0,150)
-            self.write("Player 2 is Winning", font=("Courier",
-20,"normal"), align=ALIGNMENT)
+            self.write("Player 1 is Winning", font=("Courier", 20, "normal"), align=ALIGNMENT)
             time.sleep(1)
         self.update()
 
@@ -33,7 +32,6 @@ class Scoreboard(Turtle):
         self.r_score += 1
         if self.r_score > self.l_score:
             self.goto(0,150)
-            self.write("Player 1 is Winning", font=("Courier",
-20,"normal"), align=ALIGNMENT)
+            self.write("Player 2 is Winning", font=("Courier", 20, "normal"), align=ALIGNMENT)
             time.sleep(1)
         self.update()
