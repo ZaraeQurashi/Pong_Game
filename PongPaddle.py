@@ -10,9 +10,9 @@ class Paddle(Turtle):
         self.goto(position)
 
     def go_up(self):
-        newy = self.ycor() + 20
-        self.goto(self.xcor(), newy)
+        if self.ycor() < 230:
+            self.goto(self.xcor(), self.ycor() + 20)
 
     def go_down(self):
-        newy = self.ycor() - 20
-        self.goto(self.xcor(), newy)
+        if self.ycor() > -230:
+            self.goto(self.xcor(), self.ycor() - 20)
